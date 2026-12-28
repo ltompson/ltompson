@@ -3,15 +3,6 @@
 </p>
 
 <h1 align="center">Lucas Tompson</h1>
-<p align="center"><strong>Salesforce Administrator em formação · Engenharia de Software · Full Stack</strong></p>
-<p align="center">Busco minha primeira oportunidade em Salesforce, com foco em CRM, administração e automação de processos. Desenvolvo soluções de software para necessidades reais de negócios.</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/lucastompson/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Meu LinkedIn"></a>
-  <a href="https://github.com/ltompson?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0d2038?style=for-the-badge&logo=github&logoColor=white" alt="Meu portfólio"></a>
-  <a href="https://github.com/ltompson?tab=achievements"><img src="https://img.shields.io/badge/Conquistas-30234b?style=for-the-badge&logo=github&logoColor=white" alt="Conquistas oficiais do GitHub"></a>
-  <a href="https://www.salesforce.com/trailblazer/lucastompson"><img src="https://img.shields.io/badge/Trailhead-0176D3?style=for-the-badge&logo=salesforce&logoColor=white" alt="Meu perfil Trailhead"></a>
-</p>
 
 ## Sobre mim
 
@@ -19,21 +10,32 @@
 <tr>
 <td width="60%" valign="middle">
 <pre><code>const lucas = {
-  foco: "Salesforce Admin",
   formacao: "Eng. de Software",
+  areas: [
+    "Salesforce Admin",
+    "Salesforce Developer"
+  ],
   certificacao: "Scrum Master",
   modalidade: "Remoto",
   oportunidades: [
     "Estágio", "Trainee", "Júnior"
   ]
 };</code></pre>
-<p>Transformo necessidades de negócios em soluções de software, da definição das regras à validação da entrega. Estou direcionando essa experiência prática para o ecossistema Salesforce.</p>
+<p>Sou estudante de Engenharia de Software, certificado Scrum Master, com experiência prática em projetos full stack, incluindo uma aplicação em produção utilizada por um negócio real.</p>
+<p>Estou construindo minha carreira no ecossistema Salesforce, com interesse tanto em administração e automação de processos quanto em desenvolvimento, integrações e soluções customizadas. Busco minha primeira oportunidade na plataforma, em uma equipe onde possa aprender e contribuir.</p>
 </td>
 <td width="40%" align="center" valign="middle">
 <img src="assets/about.webp" width="250" alt="Ilustração personalizada de Lucas programando à noite, visto de costas">
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucastompson/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Meu LinkedIn"></a>
+  <a href="https://github.com/ltompson?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0d2038?style=for-the-badge&logo=github&logoColor=white" alt="Meu portfólio"></a>
+  <a href="https://github.com/ltompson?tab=achievements"><img src="https://img.shields.io/badge/Conquistas-30234b?style=for-the-badge&logo=github&logoColor=white" alt="Conquistas oficiais do GitHub"></a>
+  <a href="https://www.salesforce.com/trailblazer/lucastompson"><img src="https://img.shields.io/badge/Trailhead-0176D3?style=for-the-badge&logo=salesforce&logoColor=white" alt="Meu perfil Trailhead"></a>
+</p>
 
 ## Projetos em destaque
 
@@ -71,7 +73,7 @@ Plataforma de gestão empresarial e agendamentos com proposta de arquitetura mul
 - **Engenharia de Software** — graduação em andamento.
 - **Scrum Master — CertiProf** — certificação obtida.
 - **Salesforce Administrator** — formação em andamento, com foco em CRM, modelagem de dados, permissões, relatórios e automação com Flow.
-- **Platform Developer I** — objetivo futuro de desenvolvimento na plataforma.
+- **Salesforce Developer** — interesse em desenvolvimento na plataforma, com Platform Developer I como objetivo de certificação.
 
 ## Tecnologias
 
@@ -111,6 +113,6 @@ Os dados são atualizados semanalmente por GitHub Actions e abrangem apenas info
 
 ## Contato
 
-Aberto a oportunidades remotas de estágio, trainee e júnior em Salesforce e áreas relacionadas.
+Aberto a oportunidades remotas de estágio, trainee e júnior em Administração e Desenvolvimento Salesforce.
 
 [LinkedIn](https://www.linkedin.com/in/lucastompson/) · [Trailhead](https://www.salesforce.com/trailblazer/lucastompson)
