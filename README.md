@@ -9,7 +9,10 @@
 <table>
 <tr>
 <td width="60%" valign="middle">
-<pre><code>const lucas = {
+<p><strong><code>lucas.js</code></strong> · JavaScript</p>
+
+```javascript
+const lucas = {
   cargo: "Engenheiro de Software",
   empresa: "BNW",
   formacao: "Eng. de Software",
@@ -22,7 +25,9 @@
   oportunidades: [
     "Estágio", "Trainee", "Júnior"
   ]
-};</code></pre>
+};
+```
+
 <p>Atuo como Engenheiro de Software na BNW desde janeiro de 2023, desenvolvendo e sustentando aplicações corporativas. Curso Engenharia de Software, sou certificado Scrum Master e desenvolvo projetos full stack para necessidades reais de negócios.</p>
 <p>Busco aplicar minha experiência em processos, dados, integrações e qualidade de software ao ecossistema Salesforce, com interesse em oportunidades de Administração e Desenvolvimento na plataforma.</p>
 </td>
