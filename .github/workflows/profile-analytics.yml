@@ -1,0 +1,32 @@
+name: Refresh public profile analytics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 11 * * 1'
+  push:
+    paths:
+      - 'scripts/refresh_analytics.py'
+      - '.github/workflows/profile-analytics.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-analytics
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate public metrics
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/refresh_analytics.py
+      - name: Commit updated snapshot only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/analytics.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "docs: refresh public profile analytics"
+          git push
