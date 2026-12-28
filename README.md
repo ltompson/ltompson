@@ -7,6 +7,7 @@
 <p align="center">Building practical software solutions, one project at a time.</p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/lucastompson/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Lucas Tompson on LinkedIn"></a>
   <a href="https://github.com/ltompson?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-0d2038?style=for-the-badge&logo=github&logoColor=white" alt="GitHub portfolio"></a>
   <a href="https://github.com/ltompson?tab=achievements"><img src="https://img.shields.io/badge/Achievements-30234b?style=for-the-badge&logo=github&logoColor=white" alt="Official GitHub achievements"></a>
   <a href="https://trailhead.salesforce.com/"><img src="https://img.shields.io/badge/Salesforce_learning-0070d2?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce learning on Trailhead"></a>
