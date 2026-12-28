@@ -17,6 +17,29 @@
 <text x="638" y="121" fill="#92a9c9" font-family="system-ui,Segoe UI,sans-serif" font-size="12" font-weight="600">MERGED PRs</text>
 <text x="638" y="162" fill="#f3be66" font-family="system-ui,Segoe UI,sans-serif" font-size="30" font-weight="700">8</text>
 <text x="28" y="221" fill="#eef5ff" font-family="system-ui,Segoe UI,sans-serif" font-size="19" font-weight="700">Languages by repository bytes</text>
-<text x="28" y="260" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="14" font-weight="400">Language breakdown will appear after the first successful refresh.</text>
+<text x="28" y="256" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">Java</text>
+<rect x="196" y="241" width="480" height="14" rx="7" fill="#25334a"/>
+<rect x="196" y="241" width="236.61" height="14" rx="7" fill="#5ed7ef"/>
+<text x="695" y="255" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">49.3%</text>
+<text x="28" y="280" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">TypeScript</text>
+<rect x="196" y="265" width="480" height="14" rx="7" fill="#25334a"/>
+<rect x="196" y="265" width="99.21" height="14" rx="7" fill="#a78bfa"/>
+<text x="695" y="279" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">20.7%</text>
+<text x="28" y="304" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">CSS</text>
+<rect x="196" y="289" width="480" height="14" rx="7" fill="#25334a"/>
+<rect x="196" y="289" width="57.17" height="14" rx="7" fill="#57d8a0"/>
+<text x="695" y="303" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">11.9%</text>
+<text x="28" y="328" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">HTML</text>
+<rect x="196" y="313" width="480" height="14" rx="7" fill="#25334a"/>
+<rect x="196" y="313" width="48.57" height="14" rx="7" fill="#f3be66"/>
+<text x="695" y="327" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">10.1%</text>
+<text x="28" y="352" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">JavaScript</text>
+<rect x="196" y="337" width="480" height="14" rx="7" fill="#25334a"/>
+<rect x="196" y="337" width="31.16" height="14" rx="7" fill="#ed87ae"/>
+<text x="695" y="351" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">6.5%</text>
+<text x="28" y="376" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">Shell</text>
+<rect x="196" y="361" width="480" height="14" rx="7" fill="#25334a"/>
+<rect x="196" y="361" width="6.60" height="14" rx="7" fill="#8ca5f7"/>
+<text x="695" y="375" fill="#b5c7de" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="400">1.4%</text>
 <text x="28" y="417" fill="#8398b5" font-family="system-ui,Segoe UI,sans-serif" font-size="12" font-weight="400">Updated 2026-12-28 · GitHub REST API · public data only</text>
 </svg>
