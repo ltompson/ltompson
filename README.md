@@ -10,6 +10,7 @@
   <a href="https://www.linkedin.com/in/lucastompson/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Meu LinkedIn"></a>
   <a href="https://github.com/ltompson?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0d2038?style=for-the-badge&logo=github&logoColor=white" alt="Meu portfólio"></a>
   <a href="https://github.com/ltompson?tab=achievements"><img src="https://img.shields.io/badge/Conquistas-30234b?style=for-the-badge&logo=github&logoColor=white" alt="Conquistas oficiais do GitHub"></a>
+  <a href="https://www.salesforce.com/trailblazer/lucastompson"><img src="https://img.shields.io/badge/Trailhead-0176D3?style=for-the-badge&logo=salesforce&logoColor=white" alt="Meu perfil Trailhead"></a>
 </p>
 
 ## Sobre mim
