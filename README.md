@@ -1,55 +1,84 @@
 <p align="center">
-  <img src="assets/banner.webp" width="100%" alt="Pixel-art Salesforce banner with arcade-inspired characters and cloud, automation and development icons">
+  <img src="assets/banner.webp" width="100%" alt="Capa em pixel art com temática Salesforce, programação e automação">
 </p>
 
 <h1 align="center">Lucas Tompson</h1>
-<p align="center"><strong>Software Engineering Student · Salesforce Career Path · Full-Stack Development</strong></p>
-<p align="center">Building practical software solutions, one project at a time.</p>
+<p align="center"><strong>Engenharia de Software | Salesforce Administrator em formação | Desenvolvimento Full Stack</strong></p>
+<p align="center">Busco minha primeira oportunidade em Salesforce, com foco em Administração, CRM e automação de processos. Tenho experiência prática em projetos de software, incluindo uma aplicação utilizada por um negócio real.</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lucastompson/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Lucas Tompson on LinkedIn"></a>
-  <a href="https://github.com/ltompson?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-0d2038?style=for-the-badge&logo=github&logoColor=white" alt="GitHub portfolio"></a>
-  <a href="https://github.com/ltompson?tab=achievements"><img src="https://img.shields.io/badge/Achievements-30234b?style=for-the-badge&logo=github&logoColor=white" alt="Official GitHub achievements"></a>
-  <a href="https://trailhead.salesforce.com/"><img src="https://img.shields.io/badge/Salesforce_learning-0070d2?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce learning on Trailhead"></a>
+  <a href="https://www.linkedin.com/in/lucastompson/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Meu LinkedIn"></a>
+  <a href="https://github.com/ltompson?tab=repositories"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0d2038?style=for-the-badge&logo=github&logoColor=white" alt="Meu portfólio"></a>
+  <a href="https://github.com/ltompson?tab=achievements"><img src="https://img.shields.io/badge/Conquistas-30234b?style=for-the-badge&logo=github&logoColor=white" alt="Conquistas oficiais do GitHub"></a>
 </p>
 
-## About Me
+## Sobre mim
 
 <table>
 <tr>
 <td width="58%" valign="top">
 
 <pre><code>const lucas = {
-  basedIn: "Brazil",
-  education: "Software Engineering",
-  certification: "Scrum Master",
-  focus: [
-    "Salesforce Administration",
-    "Full-Stack Development"
+  formacao: "Engenharia de Software",
+  foco: "Salesforce Administrator",
+  certificacao: "Scrum Master",
+  oportunidades: [
+    "Estágio", "Trainee", "Júnior"
   ],
-  building: [
-    "Alquimista Barbershop",
+  modalidade: "Remoto",
+  projetos: [
+    "Alquimista Barbearia",
     "Kaleidum SaaS"
-  ],
-  learning: [
-    "Salesforce Platform",
-    "CRM and automation",
-    "Software architecture"
   ]
 };</code></pre>
 
-I enjoy turning real business requirements into useful, reliable software. I am currently building my portfolio and developing practical Salesforce skills, with a focus on administration and a future development path.
+Gosto de transformar necessidades de negócios em soluções de software. Minha formação e meus projetos me permitem aplicar conceitos de modelagem de dados, regras de negócio, segurança, testes e entrega contínua. Estou direcionando esse aprendizado para o ecossistema Salesforce.
 
 </td>
 <td width="42%" align="center" valign="top">
-<img src="assets/about.webp" width="300" alt="Original illustration of Lucas working at his computer at night, viewed from behind">
+<img src="assets/about.webp" width="300" alt="Ilustração personalizada de Lucas programando à noite, visto de costas">
 </td>
 </tr>
 </table>
 
-## Technology Stack
+## Projetos em destaque
 
-**Applied in projects**
+### [Alquimista Barbearia](https://github.com/ltompson/alquimista-barbearia)
+
+**Aplicação em produção · Cliente real · Java, Spring Boot, Angular e PostgreSQL**
+
+Sistema de agendamentos e fidelização utilizado por uma barbearia de Teresina (PI). O projeto resolve problemas de disponibilidade de horários, organização da agenda e relacionamento com clientes.
+
+Minha contribuição envolve levantamento e priorização de requisitos, evolução dos fluxos, validação das regras de negócio e acompanhamento das melhorias com o estabelecimento.
+
+- Agenda individual por profissional, com controle de concorrência e prevenção de conflitos.
+- Fidelização digital: 10 cortes pagos, 11º gratuito, confirmação em lote, correção auditada e compartilhamento via WhatsApp.
+- Controle de acesso por perfil e profissional, testes automatizados e deploy com GraalVM Native Image.
+- Homologação da entrega de fidelidade: **200 testes de backend e 87 de frontend aprovados**, além de testes de navegador e segurança.
+
+[Aplicação em produção](https://alquimista-barbearia.onrender.com/) · [Demonstração](https://youtu.be/Fw21hxwDbWc) · [README técnico](https://github.com/ltompson/alquimista-barbearia) · [Evidências de testes](https://github.com/ltompson/alquimista-barbearia/actions/runs/52199599413)
+
+### [Kaleidum](https://github.com/ltompson/kaleidum-saas-multisegmentos)
+
+**SaaS multissegmentos · Em desenvolvimento**
+
+Plataforma de gestão empresarial e agendamentos com proposta de arquitetura multi-tenant e funcionalidades modulares para diferentes segmentos de serviços.
+
+O repositório público apresenta a proposta e a demonstração do produto. O código proprietário é mantido fora do portfólio público.
+
+[Ver projeto e demonstração](https://github.com/ltompson/kaleidum-saas-multisegmentos)
+
+## Formação e trilha Salesforce
+
+- **Engenharia de Software** — graduação em andamento.
+- **Scrum Master — CertiProf** — certificação obtida.
+- **Salesforce Administrator** — formação em andamento, com foco em CRM, modelagem de dados, permissões, relatórios e automação com Flow.
+- **Platform Developer I** — objetivo futuro de desenvolvimento na plataforma.
+
+
+## Tecnologias
+
+**Aplicadas nos projetos**
 
 <p>
   <img src="https://img.shields.io/badge/Java-17263d?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
@@ -64,50 +93,27 @@ I enjoy turning real business requirements into useful, reliable software. I am 
   <img src="https://img.shields.io/badge/CSS-17263d?style=for-the-badge&logo=css&logoColor=75adff" alt="CSS">
 </p>
 
-**Currently learning**
+**Em estudo na trilha Salesforce**
 
 <p>
   <img src="https://img.shields.io/badge/Salesforce-0b305d?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce">
   <img src="https://img.shields.io/badge/CRM-0b305d?style=for-the-badge" alt="CRM">
-  <img src="https://img.shields.io/badge/Flow_&_SOQL-0b305d?style=for-the-badge" alt="Flow and SOQL">
+  <img src="https://img.shields.io/badge/Flow-0b305d?style=for-the-badge" alt="Flow">
+  <img src="https://img.shields.io/badge/SOQL-0b305d?style=for-the-badge" alt="SOQL">
 </p>
 
-## Featured Projects
-
-### [Alquimista Barbershop](https://github.com/ltompson/alquimista-barbearia)
-
-**Production application** · Java · Spring Boot · Angular · PostgreSQL
-
-A real-world booking platform for a barbershop in Teresina, Brazil. It handles professional scheduling, concurrency-safe bookings, customer retention, digital loyalty cards, audited attendance and WhatsApp sharing.
-
-- Live deployment with GraalVM Native Image, Render and Neon.
-- Role-based access, transactional rules and automated quality gates.
-- Loyalty release evidence: 200 backend and 87 frontend tests passed.
-
-[Live application](https://alquimista-barbearia.onrender.com/) · [Engineering documentation](https://github.com/ltompson/alquimista-barbearia/blob/main/README.en.md)
-
-### [Kaleidum](https://github.com/ltompson/kaleidum-saas-multisegmentos)
-
-**SaaS portfolio demonstration · In development**
-
-A multi-tenant business-management platform designed for multiple service segments, with scheduling, modular workflows and a focus on tenant isolation. The public repository showcases the product without exposing its proprietary implementation.
-
-[View portfolio demonstration](https://github.com/ltompson/kaleidum-saas-multisegmentos)
-
-## GitHub Analytics
+## Atividade no GitHub
 
 <p align="center">
-  <img src="assets/analytics.svg" width="100%" alt="Public GitHub activity metrics and repository language breakdown">
+  <img src="assets/analytics.svg" width="100%" alt="Estatísticas de repositórios públicos, pull requests integrados e distribuição de linguagens">
 </p>
 
-[Contribution history](https://github.com/ltompson#year-list-container) · [Public repositories](https://github.com/ltompson?tab=repositories)
+Os dados são atualizados semanalmente por GitHub Actions e abrangem apenas informações públicas. A distribuição de linguagens representa o volume de código nos repositórios, não níveis de proficiência.
 
-## Milestones & Achievements
+[Histórico de contribuições](https://github.com/ltompson#year-list-container) · [Conquistas oficiais do GitHub](https://github.com/ltompson?tab=achievements)
 
-- **Certified Scrum Master** — CertiProf.
-- **Production software delivery** — Alquimista Barbershop, a real commercial deployment.
-- **Salesforce career development** — preparing for the Administrator certification and future Platform Developer I path.
+## Contato
 
-[View official GitHub achievements](https://github.com/ltompson?tab=achievements)
+Estou aberto a conversar sobre oportunidades de estágio, trainee e júnior em Salesforce e áreas relacionadas.
 
-<p align="center"><sub>Built around practical learning, real projects and continuous improvement.</sub></p>
+[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/lucastompson/)

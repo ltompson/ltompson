@@ -40,17 +40,17 @@ def collect():
     return {"repos":len(repos),"stars":sum(r["stargazers_count"] for r in repos),"forks":sum(r["forks_count"] for r in repos),"merged":search["total_count"],"languages":dict(languages),"date":datetime.datetime.now(datetime.timezone.utc).date().isoformat()}
 
 def svg(d):
-    lines = ['<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440" viewBox="0 0 840 440" role="img" aria-labelledby="title desc">','<title id="title">Public GitHub activity</title>','<desc id="desc">Public project repositories, stars, forks, merged pull requests and language bytes.</desc>','<rect width="840" height="440" rx="22" fill="#0c1425" stroke="#263a55"/>']
+    lines = ['<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440" viewBox="0 0 840 440" role="img" aria-labelledby="title desc">','<title id="title">Atividade pública no GitHub</title>','<desc id="desc">Repositórios públicos de projetos, estrelas, forks, pull requests integrados e volume de código por linguagem.</desc>','<rect width="840" height="440" rx="22" fill="#0c1425" stroke="#263a55"/>']
     def label(x,y,s,size=15,fill="#b5c7de",weight=400):
         lines.append(f'<text x="{x}" y="{y}" fill="{fill}" font-family="system-ui,Segoe UI,sans-serif" font-size="{size}" font-weight="{weight}">{html.escape(str(s))}</text>')
-    label(28,44,"PUBLIC GITHUB ACTIVITY",22,"#eef5ff",700)
-    label(28,70,"Public, owned, non-fork repositories · excludes this profile",14)
-    for i,(name,value) in enumerate([("PROJECT REPOS",d["repos"]),("STARS",d["stars"]),("FORKS",d["forks"]),("MERGED PRs",d["merged"])]):
+    label(28,44,"ATIVIDADE PÚBLICA NO GITHUB",22,"#eef5ff",700)
+    label(28,70,"Projetos públicos próprios · exclui forks e repositório do perfil",14)
+    for i,(name,value) in enumerate([("REPOSITÓRIOS",d["repos"]),("ESTRELAS",d["stars"]),("FORKS",d["forks"]),("PRs INTEGRADOS",d["merged"])]):
         x=28+i*198
         lines.append(f'<rect x="{x}" y="92" width="186" height="92" rx="12" fill="#18253c" stroke="#2c3b55"/>')
         label(x+16,121,name,12,"#92a9c9",600)
         label(x+16,162,value,30,COLORS[i],700)
-    label(28,221,"Languages by repository bytes",19,"#eef5ff",700)
+    label(28,221,"Linguagens por volume de código",19,"#eef5ff",700)
     total=sum(d["languages"].values())
     if total:
         langs=sorted(d["languages"].items(),key=lambda x:-x[1])[:6]
@@ -62,8 +62,8 @@ def svg(d):
             lines.append(f'<rect x="196" y="{y}" width="{max(1,480*ratio):.2f}" height="14" rx="7" fill="{COLORS[i]}"/>')
             label(695,y+14,f"{ratio*100:.1f}%",13)
     else:
-        label(28,260,"Language breakdown will appear after the first successful refresh.",14)
-    label(28,417,"Updated "+d["date"]+" · GitHub REST API · public data only",12,"#8398b5")
+        label(28,260,"A distribuição de linguagens aparecerá após a primeira atualização.",14)
+    label(28,417,"Atualizado "+d["date"]+" · GitHub REST API · somente dados públicos",12,"#8398b5")
     lines.append('</svg>')
     return "\n".join(lines)
 
