@@ -3,8 +3,8 @@
 </p>
 
 <h1 align="center">Lucas Tompson</h1>
-<p align="center"><strong>Engenharia de Software | Salesforce Administrator em formação | Desenvolvimento Full Stack</strong></p>
-<p align="center">Busco minha primeira oportunidade em Salesforce, com foco em Administração, CRM e automação de processos. Tenho experiência prática em projetos de software, incluindo uma aplicação utilizada por um negócio real.</p>
+<p align="center"><strong>Salesforce Administrator em formação · Engenharia de Software · Full Stack</strong></p>
+<p align="center">Busco minha primeira oportunidade em Salesforce, com foco em CRM, administração e automação de processos. Desenvolvo soluções de software para necessidades reais de negócios.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lucastompson/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Meu LinkedIn"></a>
@@ -17,27 +17,20 @@
 
 <table>
 <tr>
-<td width="58%" valign="top">
-
+<td width="60%" valign="middle">
 <pre><code>const lucas = {
-  formacao: "Engenharia de Software",
-  foco: "Salesforce Administrator",
+  foco: "Salesforce Admin",
+  formacao: "Eng. de Software",
   certificacao: "Scrum Master",
+  modalidade: "Remoto",
   oportunidades: [
     "Estágio", "Trainee", "Júnior"
-  ],
-  modalidade: "Remoto",
-  projetos: [
-    "Alquimista Barbearia",
-    "Kaleidum SaaS"
   ]
 };</code></pre>
-
-Gosto de transformar necessidades de negócios em soluções de software. Minha formação e meus projetos me permitem aplicar conceitos de modelagem de dados, regras de negócio, segurança, testes e entrega contínua. Estou direcionando esse aprendizado para o ecossistema Salesforce.
-
+<p>Transformo necessidades de negócios em soluções de software, da definição das regras à validação da entrega. Estou direcionando essa experiência prática para o ecossistema Salesforce.</p>
 </td>
-<td width="42%" align="center" valign="top">
-<img src="assets/about.webp" width="300" alt="Ilustração personalizada de Lucas programando à noite, visto de costas">
+<td width="40%" align="center" valign="middle">
+<img src="assets/about.webp" width="250" alt="Ilustração personalizada de Lucas programando à noite, visto de costas">
 </td>
 </tr>
 </table>
@@ -46,38 +39,50 @@ Gosto de transformar necessidades de negócios em soluções de software. Minha 
 
 ### [Alquimista Barbearia](https://github.com/ltompson/alquimista-barbearia)
 
-**Aplicação em produção · Cliente real · Java, Spring Boot, Angular e PostgreSQL**
+**Em produção · Cliente real** · Java, Spring Boot, Angular e PostgreSQL
 
-Sistema de agendamentos e fidelização utilizado por uma barbearia de Teresina (PI). O projeto resolve problemas de disponibilidade de horários, organização da agenda e relacionamento com clientes.
+Sistema de agendamentos e fidelização utilizado por uma barbearia de Teresina (PI). Organiza horários, agenda e relacionamento com clientes.
 
-Minha contribuição envolve levantamento e priorização de requisitos, evolução dos fluxos, validação das regras de negócio e acompanhamento das melhorias com o estabelecimento.
+<p align="center"><a href="https://github.com/ltompson/alquimista-barbearia"><img src="https://raw.githubusercontent.com/ltompson/alquimista-barbearia/main/docs/screenshots/agendamento-escuro-desktop-ouro.png" width="640" alt="Interface real de agendamento da Alquimista Barbearia"></a></p>
+
+**Minha contribuição:** levantamento e priorização de requisitos, evolução dos fluxos, validação de regras de negócio e acompanhamento do estabelecimento.
 
 - Agenda individual por profissional, com controle de concorrência e prevenção de conflitos.
 - Fidelização digital: 10 cortes pagos, 11º gratuito, confirmação em lote, correção auditada e compartilhamento via WhatsApp.
 - Controle de acesso por perfil e profissional, testes automatizados e deploy com GraalVM Native Image.
-- Homologação da entrega de fidelidade: **200 testes de backend e 87 de frontend aprovados**, além de testes de navegador e segurança.
+- Homologação da fidelidade: **287 testes automatizados aprovados** (200 backend e 87 frontend), além de testes de navegador e segurança.
 
 [Aplicação em produção](https://alquimista-barbearia.onrender.com/) · [Demonstração](https://youtu.be/Fw21hxwDbWc) · [README técnico](https://github.com/ltompson/alquimista-barbearia) · [Evidências de testes](https://github.com/ltompson/alquimista-barbearia/actions/runs/52199599413)
 
 ### [Kaleidum](https://github.com/ltompson/kaleidum-saas-multisegmentos)
 
-**SaaS multissegmentos · Em desenvolvimento**
+**Em desenvolvimento · SaaS multissegmentos**
 
-Plataforma de gestão empresarial e agendamentos com proposta de arquitetura multi-tenant e funcionalidades modulares para diferentes segmentos de serviços.
+Plataforma de gestão empresarial e agendamentos com proposta de arquitetura multi-tenant e módulos para diferentes segmentos de serviços. O repositório público apresenta a demonstração, preservando o código proprietário.
 
-O repositório público apresenta a proposta e a demonstração do produto. O código proprietário é mantido fora do portfólio público.
+<p align="center"><a href="https://github.com/ltompson/kaleidum-saas-multisegmentos"><img src="https://raw.githubusercontent.com/ltompson/kaleidum-saas-multisegmentos/main/media/barbearia/management.webp" width="640" alt="Painel demonstrativo de gestão empresarial do Kaleidum"></a></p>
 
 [Ver projeto e demonstração](https://github.com/ltompson/kaleidum-saas-multisegmentos)
 
 ## Formação e trilha Salesforce
+
+[**Acompanhe meu progresso no Trailhead**](https://www.salesforce.com/trailblazer/lucastompson)
 
 - **Engenharia de Software** — graduação em andamento.
 - **Scrum Master — CertiProf** — certificação obtida.
 - **Salesforce Administrator** — formação em andamento, com foco em CRM, modelagem de dados, permissões, relatórios e automação com Flow.
 - **Platform Developer I** — objetivo futuro de desenvolvimento na plataforma.
 
-
 ## Tecnologias
+
+**Em estudo na trilha Salesforce**
+
+<p>
+  <img src="https://img.shields.io/badge/Salesforce-0b305d?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce">
+  <img src="https://img.shields.io/badge/CRM-0b305d?style=for-the-badge" alt="CRM">
+  <img src="https://img.shields.io/badge/Flow-0b305d?style=for-the-badge" alt="Flow">
+  <img src="https://img.shields.io/badge/SOQL-0b305d?style=for-the-badge" alt="SOQL">
+</p>
 
 **Aplicadas nos projetos**
 
@@ -94,15 +99,6 @@ O repositório público apresenta a proposta e a demonstração do produto. O c�
   <img src="https://img.shields.io/badge/CSS-17263d?style=for-the-badge&logo=css&logoColor=75adff" alt="CSS">
 </p>
 
-**Em estudo na trilha Salesforce**
-
-<p>
-  <img src="https://img.shields.io/badge/Salesforce-0b305d?style=for-the-badge&logo=salesforce&logoColor=white" alt="Salesforce">
-  <img src="https://img.shields.io/badge/CRM-0b305d?style=for-the-badge" alt="CRM">
-  <img src="https://img.shields.io/badge/Flow-0b305d?style=for-the-badge" alt="Flow">
-  <img src="https://img.shields.io/badge/SOQL-0b305d?style=for-the-badge" alt="SOQL">
-</p>
-
 ## Atividade no GitHub
 
 <p align="center">
@@ -115,6 +111,6 @@ Os dados são atualizados semanalmente por GitHub Actions e abrangem apenas info
 
 ## Contato
 
-Estou aberto a conversar sobre oportunidades de estágio, trainee e júnior em Salesforce e áreas relacionadas.
+Aberto a oportunidades remotas de estágio, trainee e júnior em Salesforce e áreas relacionadas.
 
-[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/lucastompson/)
+[LinkedIn](https://www.linkedin.com/in/lucastompson/) · [Trailhead](https://www.salesforce.com/trailblazer/lucastompson)
