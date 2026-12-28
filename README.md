@@ -10,6 +10,8 @@
 <tr>
 <td width="60%" valign="middle">
 <pre><code>const lucas = {
+  cargo: "Engenheiro de Software",
+  empresa: "BNW",
   formacao: "Eng. de Software",
   areas: [
     "Salesforce Admin",
@@ -21,8 +23,8 @@
     "Estágio", "Trainee", "Júnior"
   ]
 };</code></pre>
-<p>Sou estudante de Engenharia de Software, certificado Scrum Master, com experiência prática em projetos full stack, incluindo uma aplicação em produção utilizada por um negócio real.</p>
-<p>Estou construindo minha carreira no ecossistema Salesforce, com interesse tanto em administração e automação de processos quanto em desenvolvimento, integrações e soluções customizadas. Busco minha primeira oportunidade na plataforma, em uma equipe onde possa aprender e contribuir.</p>
+<p>Atuo como Engenheiro de Software na BNW desde janeiro de 2023, desenvolvendo e sustentando aplicações corporativas. Curso Engenharia de Software, sou certificado Scrum Master e desenvolvo projetos full stack para necessidades reais de negócios.</p>
+<p>Busco aplicar minha experiência em processos, dados, integrações e qualidade de software ao ecossistema Salesforce, com interesse em oportunidades de Administração e Desenvolvimento na plataforma.</p>
 </td>
 <td width="40%" align="center" valign="middle">
 <img src="assets/about.webp" width="250" alt="Ilustração personalizada de Lucas programando à noite, visto de costas">
@@ -36,6 +38,30 @@
   <a href="https://github.com/ltompson?tab=achievements"><img src="https://img.shields.io/badge/Conquistas-30234b?style=for-the-badge&logo=github&logoColor=white" alt="Conquistas oficiais do GitHub"></a>
   <a href="https://www.salesforce.com/trailblazer/lucastompson"><img src="https://img.shields.io/badge/Trailhead-0176D3?style=for-the-badge&logo=salesforce&logoColor=white" alt="Meu perfil Trailhead"></a>
 </p>
+
+## Experiência profissional
+
+### Engenheiro de Software — BNW
+
+**Janeiro de 2023 – atual** · Tempo integral · Remoto
+
+Desenvolvimento, sustentação e evolução de aplicações corporativas, traduzindo regras de negócio em soluções estruturadas, seguras e escaláveis.
+
+- **Regras de negócio e processos:** levantamento e implementação de fluxos e validações, com foco na integridade e aderência às necessidades do negócio.
+- **Dados e SQL:** modelagem e manipulação de bancos relacionais, assegurando consistência, rastreabilidade e qualidade das informações.
+- **Integrações:** construção e manutenção de APIs REST e documentação de endpoints, conectando sistemas e plataformas.
+- **Sustentação:** monitoramento de ambientes em produção, análise de causa raiz, tratamento de incidentes e melhoria contínua.
+- **Entregas ágeis:** colaboração com analistas de negócio, arquitetos e QA em times Scrum e Kanban, com Git e CI/CD.
+
+**Conexão com Salesforce**
+
+| Administração Salesforce | Desenvolvimento Salesforce |
+| --- | --- |
+| Regras de negócio, processos e automação | Integração de sistemas e APIs REST |
+| Modelagem, integridade e qualidade de dados | Lógica de aplicação e bancos relacionais |
+| Levantamento de requisitos e validações | Sustentação, resolução de problemas e CI/CD |
+
+Competências profissionais transferíveis ao ecossistema Salesforce; minha formação específica na plataforma está em evolução.
 
 ## Projetos em destaque
 
@@ -86,6 +112,16 @@ Plataforma de gestão empresarial e agendamentos com proposta de arquitetura mul
   <img src="https://img.shields.io/badge/SOQL-0b305d?style=for-the-badge" alt="SOQL">
 </p>
 
+**Competências profissionais**
+
+<p>
+  <img src="https://img.shields.io/badge/SQL-17263d?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/APIs_REST-17263d?style=for-the-badge" alt="APIs REST">
+  <img src="https://img.shields.io/badge/CI%2FCD-17263d?style=for-the-badge" alt="CI/CD">
+  <img src="https://img.shields.io/badge/Scrum-17263d?style=for-the-badge" alt="Scrum">
+  <img src="https://img.shields.io/badge/Kanban-17263d?style=for-the-badge" alt="Kanban">
+</p>
+
 **Aplicadas nos projetos**
 
 <p>
@@ -113,6 +149,6 @@ Os dados são atualizados semanalmente por GitHub Actions e abrangem apenas info
 
 ## Contato
 
-Aberto a oportunidades remotas de estágio, trainee e júnior em Administração e Desenvolvimento Salesforce.
+Aberto a oportunidades remotas em Administração e Desenvolvimento Salesforce, buscando aplicar minha experiência profissional em engenharia de software à plataforma.
 
 [LinkedIn](https://www.linkedin.com/in/lucastompson/) · [Trailhead](https://www.salesforce.com/trailblazer/lucastompson)
